@@ -1,0 +1,10 @@
+build/
+*.3dsx
+*.smdh
+*.elf
+*.cia
+tests/host_tests
+tests/host_tests.exe
+romfs/data/personal.bin
+romfs/data/*.txt
+!romfs/data/README.txt
